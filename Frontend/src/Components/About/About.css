@@ -1,0 +1,131 @@
+.About {
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+  background: #f9fafc;
+}
+
+.about-main-line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 3px solid #0682ef;
+  padding-bottom: 15px;
+  width: 100%;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.about-main-line h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+}
+.why-stack img{
+    width: 200px;
+    height: 180px;
+}
+.img1{
+    position: absolute;
+    right: 0px;
+}
+.img3 img{
+    width: 100px;
+    height:100px;
+}
+.img3{
+    position: absolute;
+    left: 290px;
+    top: -90px;
+}
+.img2{
+    position: absolute;
+    right: 70px;
+    bottom: 40px;
+}
+.about-para {
+  max-width: 950px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  font-size: 18px;
+  color: #444;
+  line-height: 1.7;
+  padding: 20px;
+}
+
+.gradient-text {
+  font-size: 48px;
+  font-weight: 800;
+  background: linear-gradient(to right, #79c8edf6, #0682ef);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.catchy-line {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.catchy-line h2 {
+  font-weight: 600;
+  font-size: 26px;
+  color: #2c2c2c;
+  line-height: 1.5;
+}
+
+.ws {
+  font-size: 42px;
+  font-weight: 700;
+  color: #0c0c0c;
+  padding: 20px;
+  margin-top: 30px;
+  margin-left: 30px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.st {
+  color: #0682ef;
+}
+
+.why-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 20px;
+  padding: 20px;
+  max-width: 900px;
+  position: relative;
+}
+
+.seller, .buyer {
+  background: #ffffff;
+  padding: 25px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+#fs, #fb {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #0682ef;
+}
+
+.seller ul, .buyer ul {
+  list-style: disc;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.seller ul li p, .buyer ul li p {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.6;
+}

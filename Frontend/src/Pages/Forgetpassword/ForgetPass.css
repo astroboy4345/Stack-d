@@ -1,0 +1,44 @@
+.forget-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 15px;
+    height: 100vh;
+    background-color: rgba(8, 85, 240, 0.757);
+}
+
+
+.forget-main h2{
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+    justify-content: center;
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.forget-main form{
+    display : flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 10px;
+
+}
+
+.forget-main input{
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    width: 20vw;
+    height: 3vh;
+    background-color: white;
+    font-size: 16px;
+}

@@ -1,0 +1,94 @@
+
+.booksform,
+.electronicsform {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.book-form,
+.electronics-form {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+}
+
+/* Headings */
+.book-form h2,
+.electronics-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+
+.book-form input,
+.book-form select,
+.electronics-form input,
+.electronics-form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-form input:focus,
+.book-form select:focus,
+.electronics-form input:focus,
+.electronics-form select:focus {
+  border-color: #3498db;
+  box-shadow: 0px 0px 5px rgba(52, 152, 219, 0.4);
+}
+
+
+.drop-down-condition select {
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+
+.book-form button,
+.electronics-form button {
+  width: 100%;
+  padding: 12px;
+  background: #3498db;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.book-form button:hover,
+.electronics-form button:hover {
+  background: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .book-form,
+  .electronics-form {
+    padding: 20px;
+  }
+
+  .book-form h2,
+  .electronics-form h2 {
+    font-size: 20px;
+  }
+}

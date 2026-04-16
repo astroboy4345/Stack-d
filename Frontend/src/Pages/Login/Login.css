@@ -1,0 +1,131 @@
+/* ...existing code... */
+
+/* debug: ensure root can fill viewport and make the .login background obvious */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.login {
+  min-height: 100vh;
+  width: 100vw;
+  background-color: rgb(255, 255, 255) !important; /* debug: force color */
+  outline: 4px solid rgba(0,0,0,0.15);            /* debug: shows element bounds */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login .page h2{
+  color: #1a77e1;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-align: center;
+  font-style: italic;
+
+}
+
+/* ...existing code... */
+
+
+.page {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(255, 255, 255);
+  padding: 25px;
+  width: 100%;                 
+  max-width: 420px;            
+  border-radius: 17px;
+  margin: 10px;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;      /* ADDED: includes padding in width calculation */
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;                 /* CHANGED: keep form inside page */
+  gap: 15px;
+  padding: 15px;
+  box-sizing: border-box;      /* ADDED: prevents overflow */
+}
+
+.form-group {
+  width: 100%;                 /* CHANGED: ensures inputs stay inside page */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-sizing: border-box;      /* ADDED */
+}
+
+.input-box {
+  position: relative;
+  width: 100%;                 /* CHANGED: full width but constrained */
+  box-sizing: border-box;      /* ADDED */
+}
+
+.main-div{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input-box .icon {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #555;
+  font-size: 18px;
+}
+
+.input-box input {
+  width: 100%;                 
+  font-size: 15px;
+  height: 2.5rem;
+  border-radius: 15px;
+  padding: 10px 15px 10px 45px;
+  border: none;
+  background-color: #dfedf4;
+  outline: none;
+  box-sizing: border-box;      
+}
+
+.login-form button {
+  width: 100%;                 
+  height: 2.7rem;
+  border-radius: 15px;
+  margin-top: 25px;
+  border: none;
+  background-color: #3673b5b8;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login .pic {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 50%;
+  height: 75vh;
+  border-radius: 50px;
+  border-left : 5px solid rgb(6, 152, 237);
+}
+
+.login .pic img {
+  width: 100%;
+  max-height: 100%;
+  border-radius: 50%;
+}

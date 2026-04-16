@@ -1,0 +1,63 @@
+.navbar-main{
+    display: flex;
+    background-color: rgb(35, 30, 30);
+    padding: 10px;
+    margin-right: 10px;
+    margin-left: 10px;
+    border-radius: 20px;
+    align-items: center;
+    color: white;
+    justify-content:space-between;
+    flex-direction: row;
+    height: fit-content;
+    position: relative;
+}
+
+.logo-image{
+    padding-left: 10px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.logo-image img{
+    width: 120px;
+    height: 90px;
+    border-radius:50px 50px;
+}
+
+.resources{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-contents{
+    display: flex;
+    cursor: pointer;
+    flex-direction: row;
+    align-content: center;
+    justify-content: flex-start;
+    gap: 75px;
+    width: 50%;
+    padding: 10px;
+}
+
+.active {
+  color:  #0682ef;;
+  cursor: pointer;
+  font-weight: bold;
+  border-bottom: 2px solid  #0682ef;
+}
+
+
+.profile{
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+.profile-Link{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}

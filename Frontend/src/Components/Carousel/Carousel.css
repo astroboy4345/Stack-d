@@ -1,0 +1,53 @@
+.main-carousel{
+    padding: 20px;
+}
+.carousel-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.carousel {
+  display: flex;
+  margin-left:  60px;
+  margin-right: 60px;
+  flex-direction: row;
+  gap: 16px;              
+  padding: 20px;
+  overflow-x: auto;     
+  scroll-behavior: smooth; 
+  scroll-snap-type: x mandatory; 
+  align-items: center;
+  position: relative;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none; 
+}
+
+.carousel > * {
+  flex: 0 0 auto;          
+  scroll-snap-align: center; 
+}
+.prev-btn{
+     position: absolute;
+     left: 18px;
+     cursor: pointer;
+
+}
+.prev-btn p{
+    font-size: 30px;
+    font-weight: 500;
+}
+.next-btn{
+    position: absolute;
+    right: 18px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.next-btn p{
+    font-size: 30px;
+    font-weight: 500;
+}
